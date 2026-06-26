@@ -1,0 +1,275 @@
+[2026-06-21T12:05:51.644Z] envPath: C:\Users\durga\OneDrive\Desktop\VIDEO PORTFOLIO\.env.local, exists: true
+  Parsed MONGODB_URI: mongodb+srv://DurgaPraveen:****@cluster0.tu1wd6o.mongodb.net/portfolio?retryWrites=true&w=majority
+  Final URI used: mongodb+srv://DurgaPraveen:****@cluster0.tu1wd6o.mongodb.net/portfolio?retryWrites=true&w=majority
+[2026-06-21T12:05:51.763Z] envPath: C:\Users\durga\OneDrive\Desktop\VIDEO PORTFOLIO\.env.local, exists: true
+  Parsed MONGODB_URI: mongodb+srv://DurgaPraveen:****@cluster0.tu1wd6o.mongodb.net/portfolio?retryWrites=true&w=majority
+  Final URI used: mongodb+srv://DurgaPraveen:****@cluster0.tu1wd6o.mongodb.net/portfolio?retryWrites=true&w=majority
+[2026-06-21T12:25:44.983Z] envPath: C:\Users\durga\OneDrive\Desktop\VIDEO PORTFOLIO\.env.local, exists: true
+  Parsed MONGODB_URI: mongodb+srv://DurgaPraveen:****@cluster0.tu1wd6o.mongodb.net/portfolio?retryWrites=true&w=majority
+  Final URI used: mongodb+srv://DurgaPraveen:****@cluster0.tu1wd6o.mongodb.net/portfolio?retryWrites=true&w=majority
+[2026-06-21T12:25:45.004Z] envPath: C:\Users\durga\OneDrive\Desktop\VIDEO PORTFOLIO\.env.local, exists: true
+  Parsed MONGODB_URI: mongodb+srv://DurgaPraveen:****@cluster0.tu1wd6o.mongodb.net/portfolio?retryWrites=true&w=majority
+  Final URI used: mongodb+srv://DurgaPraveen:****@cluster0.tu1wd6o.mongodb.net/portfolio?retryWrites=true&w=majority
+[2026-06-21T12:27:29.349Z] envPath: C:\Users\durga\OneDrive\Desktop\VIDEO PORTFOLIO\.env.local, exists: true
+  Parsed MONGODB_URI: mongodb+srv://DurgaPraveen:****@cluster0.tu1wd6o.mongodb.net/portfolio?retryWrites=true&w=majority
+  Final URI used: mongodb+srv://DurgaPraveen:****@cluster0.tu1wd6o.mongodb.net/portfolio?retryWrites=true&w=majority
+[2026-06-21T12:27:29.529Z] envPath: C:\Users\durga\OneDrive\Desktop\VIDEO PORTFOLIO\.env.local, exists: true
+  Parsed MONGODB_URI: mongodb+srv://DurgaPraveen:****@cluster0.tu1wd6o.mongodb.net/portfolio?retryWrites=true&w=majority
+  Final URI used: mongodb+srv://DurgaPraveen:****@cluster0.tu1wd6o.mongodb.net/portfolio?retryWrites=true&w=majority
+[2026-06-21T12:42:26.353Z] envPath: C:\Users\durga\OneDrive\Desktop\VIDEO PORTFOLIO\.env.local, exists: true
+  Parsed MONGODB_URI: mongodb+srv://DurgaPraveen:****@cluster0.tu1wd6o.mongodb.net/portfolio?retryWrites=true&w=majority
+  Final URI used: mongodb+srv://DurgaPraveen:****@cluster0.tu1wd6o.mongodb.net/portfolio?retryWrites=true&w=majority
+[2026-06-21T12:42:26.366Z] envPath: C:\Users\durga\OneDrive\Desktop\VIDEO PORTFOLIO\.env.local, exists: true
+  Parsed MONGODB_URI: mongodb+srv://DurgaPraveen:****@cluster0.tu1wd6o.mongodb.net/portfolio?retryWrites=true&w=majority
+  Final URI used: mongodb+srv://DurgaPraveen:****@cluster0.tu1wd6o.mongodb.net/portfolio?retryWrites=true&w=majority
+[2026-06-21T12:42:26.863Z] envPath: C:\Users\durga\OneDrive\Desktop\VIDEO PORTFOLIO\.env.local, exists: true
+  Parsed MONGODB_URI: mongodb+srv://DurgaPraveen:****@cluster0.tu1wd6o.mongodb.net/portfolio?retryWrites=true&w=majority
+  Final URI used: mongodb+srv://DurgaPraveen:****@cluster0.tu1wd6o.mongodb.net/portfolio?retryWrites=true&w=majority
+[2026-06-21T12:42:27.171Z] envPath: C:\Users\durga\OneDrive\Desktop\VIDEO PORTFOLIO\.env.local, exists: true
+  Parsed MONGODB_URI: mongodb+srv://DurgaPraveen:****@cluster0.tu1wd6o.mongodb.net/portfolio?retryWrites=true&w=majority
+  Final URI used: mongodb+srv://DurgaPraveen:****@cluster0.tu1wd6o.mongodb.net/portfolio?retryWrites=true&w=majority
+[2026-06-21T14:51:11.993Z] envPath: C:\Users\durga\OneDrive\Desktop\VIDEO PORTFOLIO\.env.local, exists: true
+  Parsed MONGODB_URI: mongodb+srv://DurgaPraveen:****@cluster0.tu1wd6o.mongodb.net/portfolio?retryWrites=true&w=majority
+  Final URI used: mongodb+srv://DurgaPraveen:****@cluster0.tu1wd6o.mongodb.net/portfolio?retryWrites=true&w=majority
+[2026-06-21T14:51:12.029Z] envPath: C:\Users\durga\OneDrive\Desktop\VIDEO PORTFOLIO\.env.local, exists: true
+  Parsed MONGODB_URI: mongodb+srv://DurgaPraveen:****@cluster0.tu1wd6o.mongodb.net/portfolio?retryWrites=true&w=majority
+  Final URI used: mongodb+srv://DurgaPraveen:****@cluster0.tu1wd6o.mongodb.net/portfolio?retryWrites=true&w=majority
+[2026-06-21T14:51:12.847Z] envPath: C:\Users\durga\OneDrive\Desktop\VIDEO PORTFOLIO\.env.local, exists: true
+  Parsed MONGODB_URI: mongodb+srv://DurgaPraveen:****@cluster0.tu1wd6o.mongodb.net/portfolio?retryWrites=true&w=majority
+  Final URI used: mongodb+srv://DurgaPraveen:****@cluster0.tu1wd6o.mongodb.net/portfolio?retryWrites=true&w=majority
+[2026-06-21T14:51:13.275Z] envPath: C:\Users\durga\OneDrive\Desktop\VIDEO PORTFOLIO\.env.local, exists: true
+  Parsed MONGODB_URI: mongodb+srv://DurgaPraveen:****@cluster0.tu1wd6o.mongodb.net/portfolio?retryWrites=true&w=majority
+  Final URI used: mongodb+srv://DurgaPraveen:****@cluster0.tu1wd6o.mongodb.net/portfolio?retryWrites=true&w=majority
+[2026-06-21T14:52:56.178Z] envPath: C:\Users\durga\OneDrive\Desktop\VIDEO PORTFOLIO\.env.local, exists: true
+  Parsed MONGODB_URI: mongodb+srv://DurgaPraveen:****@cluster0.tu1wd6o.mongodb.net/portfolio?retryWrites=true&w=majority
+  Final URI used: mongodb+srv://DurgaPraveen:****@cluster0.tu1wd6o.mongodb.net/portfolio?retryWrites=true&w=majority
+[2026-06-21T14:52:56.190Z] envPath: C:\Users\durga\OneDrive\Desktop\VIDEO PORTFOLIO\.env.local, exists: true
+  Parsed MONGODB_URI: mongodb+srv://DurgaPraveen:****@cluster0.tu1wd6o.mongodb.net/portfolio?retryWrites=true&w=majority
+  Final URI used: mongodb+srv://DurgaPraveen:****@cluster0.tu1wd6o.mongodb.net/portfolio?retryWrites=true&w=majority
+[2026-06-21T14:52:56.453Z] envPath: C:\Users\durga\OneDrive\Desktop\VIDEO PORTFOLIO\.env.local, exists: true
+  Parsed MONGODB_URI: mongodb+srv://DurgaPraveen:****@cluster0.tu1wd6o.mongodb.net/portfolio?retryWrites=true&w=majority
+  Final URI used: mongodb+srv://DurgaPraveen:****@cluster0.tu1wd6o.mongodb.net/portfolio?retryWrites=true&w=majority
+[2026-06-21T14:52:56.640Z] envPath: C:\Users\durga\OneDrive\Desktop\VIDEO PORTFOLIO\.env.local, exists: true
+  Parsed MONGODB_URI: mongodb+srv://DurgaPraveen:****@cluster0.tu1wd6o.mongodb.net/portfolio?retryWrites=true&w=majority
+  Final URI used: mongodb+srv://DurgaPraveen:****@cluster0.tu1wd6o.mongodb.net/portfolio?retryWrites=true&w=majority
+[2026-06-21T15:03:31.421Z] envPath: C:\Users\durga\OneDrive\Desktop\VIDEO PORTFOLIO\.env.local, exists: true
+  Parsed MONGODB_URI: mongodb+srv://DurgaPraveen:****@cluster0.tu1wd6o.mongodb.net/portfolio?retryWrites=true&w=majority
+  Final URI used: mongodb+srv://DurgaPraveen:****@cluster0.tu1wd6o.mongodb.net/portfolio?retryWrites=true&w=majority
+[2026-06-21T15:03:31.437Z] envPath: C:\Users\durga\OneDrive\Desktop\VIDEO PORTFOLIO\.env.local, exists: true
+  Parsed MONGODB_URI: mongodb+srv://DurgaPraveen:****@cluster0.tu1wd6o.mongodb.net/portfolio?retryWrites=true&w=majority
+  Final URI used: mongodb+srv://DurgaPraveen:****@cluster0.tu1wd6o.mongodb.net/portfolio?retryWrites=true&w=majority
+[2026-06-21T15:03:31.723Z] envPath: C:\Users\durga\OneDrive\Desktop\VIDEO PORTFOLIO\.env.local, exists: true
+  Parsed MONGODB_URI: mongodb+srv://DurgaPraveen:****@cluster0.tu1wd6o.mongodb.net/portfolio?retryWrites=true&w=majority
+  Final URI used: mongodb+srv://DurgaPraveen:****@cluster0.tu1wd6o.mongodb.net/portfolio?retryWrites=true&w=majority
+[2026-06-21T15:03:31.922Z] envPath: C:\Users\durga\OneDrive\Desktop\VIDEO PORTFOLIO\.env.local, exists: true
+  Parsed MONGODB_URI: mongodb+srv://DurgaPraveen:****@cluster0.tu1wd6o.mongodb.net/portfolio?retryWrites=true&w=majority
+  Final URI used: mongodb+srv://DurgaPraveen:****@cluster0.tu1wd6o.mongodb.net/portfolio?retryWrites=true&w=majority
+[2026-06-21T15:04:54.014Z] envPath: C:\Users\durga\OneDrive\Desktop\VIDEO PORTFOLIO\.env.local, exists: true
+  Parsed MONGODB_URI: mongodb+srv://DurgaPraveen:****@cluster0.tu1wd6o.mongodb.net/portfolio?retryWrites=true&w=majority
+  Final URI used: mongodb+srv://DurgaPraveen:****@cluster0.tu1wd6o.mongodb.net/portfolio?retryWrites=true&w=majority
+[2026-06-21T15:04:54.026Z] envPath: C:\Users\durga\OneDrive\Desktop\VIDEO PORTFOLIO\.env.local, exists: true
+  Parsed MONGODB_URI: mongodb+srv://DurgaPraveen:****@cluster0.tu1wd6o.mongodb.net/portfolio?retryWrites=true&w=majority
+  Final URI used: mongodb+srv://DurgaPraveen:****@cluster0.tu1wd6o.mongodb.net/portfolio?retryWrites=true&w=majority
+[2026-06-21T15:04:54.760Z] envPath: C:\Users\durga\OneDrive\Desktop\VIDEO PORTFOLIO\.env.local, exists: true
+  Parsed MONGODB_URI: mongodb+srv://DurgaPraveen:****@cluster0.tu1wd6o.mongodb.net/portfolio?retryWrites=true&w=majority
+  Final URI used: mongodb+srv://DurgaPraveen:****@cluster0.tu1wd6o.mongodb.net/portfolio?retryWrites=true&w=majority
+[2026-06-21T15:04:54.912Z] envPath: C:\Users\durga\OneDrive\Desktop\VIDEO PORTFOLIO\.env.local, exists: true
+  Parsed MONGODB_URI: mongodb+srv://DurgaPraveen:****@cluster0.tu1wd6o.mongodb.net/portfolio?retryWrites=true&w=majority
+  Final URI used: mongodb+srv://DurgaPraveen:****@cluster0.tu1wd6o.mongodb.net/portfolio?retryWrites=true&w=majority
+[2026-06-21T15:14:13.072Z] envPath: C:\Users\durga\OneDrive\Desktop\VIDEO PORTFOLIO\.env.local, exists: true
+  Parsed MONGODB_URI: mongodb+srv://DurgaPraveen:****@cluster0.tu1wd6o.mongodb.net/portfolio?retryWrites=true&w=majority
+  Final URI used: mongodb+srv://DurgaPraveen:****@cluster0.tu1wd6o.mongodb.net/portfolio?retryWrites=true&w=majority
+[2026-06-21T15:14:13.087Z] envPath: C:\Users\durga\OneDrive\Desktop\VIDEO PORTFOLIO\.env.local, exists: true
+  Parsed MONGODB_URI: mongodb+srv://DurgaPraveen:****@cluster0.tu1wd6o.mongodb.net/portfolio?retryWrites=true&w=majority
+  Final URI used: mongodb+srv://DurgaPraveen:****@cluster0.tu1wd6o.mongodb.net/portfolio?retryWrites=true&w=majority
+[2026-06-21T15:14:13.337Z] envPath: C:\Users\durga\OneDrive\Desktop\VIDEO PORTFOLIO\.env.local, exists: true
+  Parsed MONGODB_URI: mongodb+srv://DurgaPraveen:****@cluster0.tu1wd6o.mongodb.net/portfolio?retryWrites=true&w=majority
+  Final URI used: mongodb+srv://DurgaPraveen:****@cluster0.tu1wd6o.mongodb.net/portfolio?retryWrites=true&w=majority
+[2026-06-21T15:14:13.576Z] envPath: C:\Users\durga\OneDrive\Desktop\VIDEO PORTFOLIO\.env.local, exists: true
+  Parsed MONGODB_URI: mongodb+srv://DurgaPraveen:****@cluster0.tu1wd6o.mongodb.net/portfolio?retryWrites=true&w=majority
+  Final URI used: mongodb+srv://DurgaPraveen:****@cluster0.tu1wd6o.mongodb.net/portfolio?retryWrites=true&w=majority
+[2026-06-21T15:43:54.395Z] envPath: C:\Users\durga\OneDrive\Desktop\VIDEO PORTFOLIO\.env.local, exists: true
+  Parsed MONGODB_URI: mongodb+srv://DurgaPraveen:****@cluster0.tu1wd6o.mongodb.net/portfolio?retryWrites=true&w=majority
+  Final URI used: mongodb+srv://DurgaPraveen:****@cluster0.tu1wd6o.mongodb.net/portfolio?retryWrites=true&w=majority
+[2026-06-21T15:43:54.426Z] envPath: C:\Users\durga\OneDrive\Desktop\VIDEO PORTFOLIO\.env.local, exists: true
+  Parsed MONGODB_URI: mongodb+srv://DurgaPraveen:****@cluster0.tu1wd6o.mongodb.net/portfolio?retryWrites=true&w=majority
+  Final URI used: mongodb+srv://DurgaPraveen:****@cluster0.tu1wd6o.mongodb.net/portfolio?retryWrites=true&w=majority
+[2026-06-21T15:43:55.360Z] envPath: C:\Users\durga\OneDrive\Desktop\VIDEO PORTFOLIO\.env.local, exists: true
+  Parsed MONGODB_URI: mongodb+srv://DurgaPraveen:****@cluster0.tu1wd6o.mongodb.net/portfolio?retryWrites=true&w=majority
+  Final URI used: mongodb+srv://DurgaPraveen:****@cluster0.tu1wd6o.mongodb.net/portfolio?retryWrites=true&w=majority
+[2026-06-21T15:43:55.528Z] envPath: C:\Users\durga\OneDrive\Desktop\VIDEO PORTFOLIO\.env.local, exists: true
+  Parsed MONGODB_URI: mongodb+srv://DurgaPraveen:****@cluster0.tu1wd6o.mongodb.net/portfolio?retryWrites=true&w=majority
+  Final URI used: mongodb+srv://DurgaPraveen:****@cluster0.tu1wd6o.mongodb.net/portfolio?retryWrites=true&w=majority
+[2026-06-21T15:48:44.221Z] envPath: C:\Users\durga\OneDrive\Desktop\VIDEO PORTFOLIO\.env.local, exists: true
+  Parsed MONGODB_URI: mongodb+srv://DurgaPraveen:****@cluster0.tu1wd6o.mongodb.net/portfolio?retryWrites=true&w=majority
+  Final URI used: mongodb+srv://DurgaPraveen:****@cluster0.tu1wd6o.mongodb.net/portfolio?retryWrites=true&w=majority
+[2026-06-21T15:48:44.239Z] envPath: C:\Users\durga\OneDrive\Desktop\VIDEO PORTFOLIO\.env.local, exists: true
+  Parsed MONGODB_URI: mongodb+srv://DurgaPraveen:****@cluster0.tu1wd6o.mongodb.net/portfolio?retryWrites=true&w=majority
+  Final URI used: mongodb+srv://DurgaPraveen:****@cluster0.tu1wd6o.mongodb.net/portfolio?retryWrites=true&w=majority
+[2026-06-21T15:48:44.488Z] envPath: C:\Users\durga\OneDrive\Desktop\VIDEO PORTFOLIO\.env.local, exists: true
+  Parsed MONGODB_URI: mongodb+srv://DurgaPraveen:****@cluster0.tu1wd6o.mongodb.net/portfolio?retryWrites=true&w=majority
+  Final URI used: mongodb+srv://DurgaPraveen:****@cluster0.tu1wd6o.mongodb.net/portfolio?retryWrites=true&w=majority
+[2026-06-21T15:48:44.688Z] envPath: C:\Users\durga\OneDrive\Desktop\VIDEO PORTFOLIO\.env.local, exists: true
+  Parsed MONGODB_URI: mongodb+srv://DurgaPraveen:****@cluster0.tu1wd6o.mongodb.net/portfolio?retryWrites=true&w=majority
+  Final URI used: mongodb+srv://DurgaPraveen:****@cluster0.tu1wd6o.mongodb.net/portfolio?retryWrites=true&w=majority
+[2026-06-21T16:12:33.248Z] envPath: C:\Users\durga\OneDrive\Desktop\VIDEO PORTFOLIO\.env.local, exists: true
+  Parsed MONGODB_URI: mongodb+srv://DurgaPraveen:****@cluster0.tu1wd6o.mongodb.net/portfolio?retryWrites=true&w=majority
+  Final URI used: mongodb+srv://DurgaPraveen:****@cluster0.tu1wd6o.mongodb.net/portfolio?retryWrites=true&w=majority
+[2026-06-21T16:12:33.280Z] envPath: C:\Users\durga\OneDrive\Desktop\VIDEO PORTFOLIO\.env.local, exists: true
+  Parsed MONGODB_URI: mongodb+srv://DurgaPraveen:****@cluster0.tu1wd6o.mongodb.net/portfolio?retryWrites=true&w=majority
+  Final URI used: mongodb+srv://DurgaPraveen:****@cluster0.tu1wd6o.mongodb.net/portfolio?retryWrites=true&w=majority
+[2026-06-21T16:12:34.126Z] envPath: C:\Users\durga\OneDrive\Desktop\VIDEO PORTFOLIO\.env.local, exists: true
+  Parsed MONGODB_URI: mongodb+srv://DurgaPraveen:****@cluster0.tu1wd6o.mongodb.net/portfolio?retryWrites=true&w=majority
+  Final URI used: mongodb+srv://DurgaPraveen:****@cluster0.tu1wd6o.mongodb.net/portfolio?retryWrites=true&w=majority
+[2026-06-21T16:12:34.504Z] envPath: C:\Users\durga\OneDrive\Desktop\VIDEO PORTFOLIO\.env.local, exists: true
+  Parsed MONGODB_URI: mongodb+srv://DurgaPraveen:****@cluster0.tu1wd6o.mongodb.net/portfolio?retryWrites=true&w=majority
+  Final URI used: mongodb+srv://DurgaPraveen:****@cluster0.tu1wd6o.mongodb.net/portfolio?retryWrites=true&w=majority
+[2026-06-21T16:18:03.391Z] envPath: C:\Users\durga\OneDrive\Desktop\VIDEO PORTFOLIO\.env.local, exists: true
+  Parsed MONGODB_URI: mongodb+srv://DurgaPraveen:****@cluster0.tu1wd6o.mongodb.net/portfolio?retryWrites=true&w=majority
+  Final URI used: mongodb+srv://DurgaPraveen:****@cluster0.tu1wd6o.mongodb.net/portfolio?retryWrites=true&w=majority
+[2026-06-25T19:27:18.524Z] envPath: C:\Users\pavan\Downloads\Video-Portfolio-main\Video-Portfolio-main\.env.local, exists: false
+  Final URI used: empty
+[2026-06-25T19:27:18.565Z] envPath: C:\Users\pavan\Downloads\Video-Portfolio-main\Video-Portfolio-main\.env.local, exists: false
+  Final URI used: empty
+[2026-06-25T19:27:20.408Z] envPath: C:\Users\pavan\Downloads\Video-Portfolio-main\Video-Portfolio-main\.env.local, exists: false
+  Final URI used: empty
+[2026-06-25T19:27:20.429Z] envPath: C:\Users\pavan\Downloads\Video-Portfolio-main\Video-Portfolio-main\.env.local, exists: false
+  Final URI used: empty
+[2026-06-25T19:30:17.705Z] envPath: C:\Users\pavan\Downloads\Video-Portfolio-main\Video-Portfolio-main\.env.local, exists: false
+  Final URI used: empty
+[2026-06-25T19:30:17.723Z] envPath: C:\Users\pavan\Downloads\Video-Portfolio-main\Video-Portfolio-main\.env.local, exists: false
+  Final URI used: empty
+[2026-06-25T19:30:18.341Z] envPath: C:\Users\pavan\Downloads\Video-Portfolio-main\Video-Portfolio-main\.env.local, exists: false
+  Final URI used: empty
+[2026-06-25T19:30:18.354Z] envPath: C:\Users\pavan\Downloads\Video-Portfolio-main\Video-Portfolio-main\.env.local, exists: false
+  Final URI used: empty
+[2026-06-25T19:39:44.368Z] envPath: C:\Users\pavan\Downloads\Video-Portfolio-main\Video-Portfolio-main\.env.local, exists: false
+  Final URI used: empty
+[2026-06-25T19:39:44.385Z] envPath: C:\Users\pavan\Downloads\Video-Portfolio-main\Video-Portfolio-main\.env.local, exists: false
+  Final URI used: empty
+[2026-06-25T19:39:44.802Z] envPath: C:\Users\pavan\Downloads\Video-Portfolio-main\Video-Portfolio-main\.env.local, exists: false
+  Final URI used: empty
+[2026-06-25T19:39:44.811Z] envPath: C:\Users\pavan\Downloads\Video-Portfolio-main\Video-Portfolio-main\.env.local, exists: false
+  Final URI used: empty
+[2026-06-25T19:40:25.178Z] envPath: C:\Users\pavan\Downloads\Video-Portfolio-main\Video-Portfolio-main\.env.local, exists: false
+  Final URI used: empty
+[2026-06-25T19:40:25.205Z] envPath: C:\Users\pavan\Downloads\Video-Portfolio-main\Video-Portfolio-main\.env.local, exists: false
+  Final URI used: empty
+[2026-06-25T19:40:25.493Z] envPath: C:\Users\pavan\Downloads\Video-Portfolio-main\Video-Portfolio-main\.env.local, exists: false
+  Final URI used: empty
+[2026-06-25T19:40:25.499Z] envPath: C:\Users\pavan\Downloads\Video-Portfolio-main\Video-Portfolio-main\.env.local, exists: false
+  Final URI used: empty
+[2026-06-25T19:40:25.914Z] envPath: C:\Users\pavan\Downloads\Video-Portfolio-main\Video-Portfolio-main\.env.local, exists: false
+  Final URI used: empty
+[2026-06-25T19:40:25.923Z] envPath: C:\Users\pavan\Downloads\Video-Portfolio-main\Video-Portfolio-main\.env.local, exists: false
+  Final URI used: empty
+[2026-06-25T19:40:26.245Z] envPath: C:\Users\pavan\Downloads\Video-Portfolio-main\Video-Portfolio-main\.env.local, exists: false
+  Final URI used: empty
+[2026-06-25T19:40:26.255Z] envPath: C:\Users\pavan\Downloads\Video-Portfolio-main\Video-Portfolio-main\.env.local, exists: false
+  Final URI used: empty
+[2026-06-25T20:02:25.575Z] envPath: C:\Users\pavan\Downloads\Video-Portfolio-main\Video-Portfolio-main\.env.local, exists: false
+  Final URI used: empty
+[2026-06-25T20:02:25.586Z] envPath: C:\Users\pavan\Downloads\Video-Portfolio-main\Video-Portfolio-main\.env.local, exists: false
+  Final URI used: empty
+[2026-06-25T20:02:25.957Z] envPath: C:\Users\pavan\Downloads\Video-Portfolio-main\Video-Portfolio-main\.env.local, exists: false
+  Final URI used: empty
+[2026-06-25T20:02:25.961Z] envPath: C:\Users\pavan\Downloads\Video-Portfolio-main\Video-Portfolio-main\.env.local, exists: false
+  Final URI used: empty
+[2026-06-25T20:02:35.594Z] envPath: C:\Users\pavan\Downloads\Video-Portfolio-main\Video-Portfolio-main\.env.local, exists: false
+  Final URI used: empty
+[2026-06-25T20:02:35.601Z] envPath: C:\Users\pavan\Downloads\Video-Portfolio-main\Video-Portfolio-main\.env.local, exists: false
+  Final URI used: empty
+[2026-06-25T20:02:36.942Z] envPath: C:\Users\pavan\Downloads\Video-Portfolio-main\Video-Portfolio-main\.env.local, exists: false
+  Final URI used: empty
+[2026-06-25T20:02:36.946Z] envPath: C:\Users\pavan\Downloads\Video-Portfolio-main\Video-Portfolio-main\.env.local, exists: false
+  Final URI used: empty
+[2026-06-25T20:03:03.598Z] envPath: C:\Users\pavan\Downloads\Video-Portfolio-main\Video-Portfolio-main\.env.local, exists: false
+  Final URI used: empty
+[2026-06-25T20:03:03.606Z] envPath: C:\Users\pavan\Downloads\Video-Portfolio-main\Video-Portfolio-main\.env.local, exists: false
+  Final URI used: empty
+[2026-06-25T20:03:03.940Z] envPath: C:\Users\pavan\Downloads\Video-Portfolio-main\Video-Portfolio-main\.env.local, exists: false
+  Final URI used: empty
+[2026-06-25T20:03:03.948Z] envPath: C:\Users\pavan\Downloads\Video-Portfolio-main\Video-Portfolio-main\.env.local, exists: false
+  Final URI used: empty
+[2026-06-25T20:03:27.361Z] envPath: C:\Users\pavan\Downloads\Video-Portfolio-main\Video-Portfolio-main\.env.local, exists: false
+  Final URI used: empty
+[2026-06-25T20:03:27.368Z] envPath: C:\Users\pavan\Downloads\Video-Portfolio-main\Video-Portfolio-main\.env.local, exists: false
+  Final URI used: empty
+[2026-06-25T20:03:27.743Z] envPath: C:\Users\pavan\Downloads\Video-Portfolio-main\Video-Portfolio-main\.env.local, exists: false
+  Final URI used: empty
+[2026-06-25T20:03:27.748Z] envPath: C:\Users\pavan\Downloads\Video-Portfolio-main\Video-Portfolio-main\.env.local, exists: false
+  Final URI used: empty
+[2026-06-26T05:33:45.438Z] envPath: C:\Users\pavan\Downloads\Video-Portfolio-main\Video-Portfolio-main\.env.local, exists: false
+  Final URI used: empty
+[2026-06-26T05:33:45.467Z] envPath: C:\Users\pavan\Downloads\Video-Portfolio-main\Video-Portfolio-main\.env.local, exists: false
+  Final URI used: empty
+[2026-06-26T05:33:47.059Z] envPath: C:\Users\pavan\Downloads\Video-Portfolio-main\Video-Portfolio-main\.env.local, exists: false
+  Final URI used: empty
+[2026-06-26T05:33:47.079Z] envPath: C:\Users\pavan\Downloads\Video-Portfolio-main\Video-Portfolio-main\.env.local, exists: false
+  Final URI used: empty
+[2026-06-26T05:38:55.589Z] envPath: C:\Users\pavan\Downloads\Video-Portfolio-main\Video-Portfolio-main\.env.local, exists: true
+  Parsed MONGODB_URI: mongodb+srv://ManepalliPavanVedesh:****@cluster0.tu1wd6o.mongodb.net/portfolio?retryWrites=true&w=majority
+  Final URI used: mongodb+srv://ManepalliPavanVedesh:****@cluster0.tu1wd6o.mongodb.net/portfolio?retryWrites=true&w=majority
+[2026-06-26T05:38:55.614Z] envPath: C:\Users\pavan\Downloads\Video-Portfolio-main\Video-Portfolio-main\.env.local, exists: true
+  Parsed MONGODB_URI: mongodb+srv://ManepalliPavanVedesh:****@cluster0.tu1wd6o.mongodb.net/portfolio?retryWrites=true&w=majority
+  Final URI used: mongodb+srv://ManepalliPavanVedesh:****@cluster0.tu1wd6o.mongodb.net/portfolio?retryWrites=true&w=majority
+[2026-06-26T05:38:56.101Z] envPath: C:\Users\pavan\Downloads\Video-Portfolio-main\Video-Portfolio-main\.env.local, exists: true
+  Parsed MONGODB_URI: mongodb+srv://ManepalliPavanVedesh:****@cluster0.tu1wd6o.mongodb.net/portfolio?retryWrites=true&w=majority
+  Final URI used: mongodb+srv://ManepalliPavanVedesh:****@cluster0.tu1wd6o.mongodb.net/portfolio?retryWrites=true&w=majority
+[2026-06-26T05:38:56.121Z] envPath: C:\Users\pavan\Downloads\Video-Portfolio-main\Video-Portfolio-main\.env.local, exists: true
+  Parsed MONGODB_URI: mongodb+srv://ManepalliPavanVedesh:****@cluster0.tu1wd6o.mongodb.net/portfolio?retryWrites=true&w=majority
+  Final URI used: mongodb+srv://ManepalliPavanVedesh:****@cluster0.tu1wd6o.mongodb.net/portfolio?retryWrites=true&w=majority
+[2026-06-26T05:40:01.237Z] envPath: C:\Users\pavan\Downloads\Video-Portfolio-main\Video-Portfolio-main\.env.local, exists: true
+  Parsed MONGODB_URI: mongodb+srv://ManepalliPavanVedesh:****@cluster0.tu1wd6o.mongodb.net/portfolio?retryWrites=true&w=majority
+  Final URI used: mongodb+srv://ManepalliPavanVedesh:****@cluster0.tu1wd6o.mongodb.net/portfolio?retryWrites=true&w=majority
+[2026-06-26T05:40:01.349Z] envPath: C:\Users\pavan\Downloads\Video-Portfolio-main\Video-Portfolio-main\.env.local, exists: true
+  Parsed MONGODB_URI: mongodb+srv://ManepalliPavanVedesh:****@cluster0.tu1wd6o.mongodb.net/portfolio?retryWrites=true&w=majority
+  Final URI used: mongodb+srv://ManepalliPavanVedesh:****@cluster0.tu1wd6o.mongodb.net/portfolio?retryWrites=true&w=majority
+[2026-06-26T05:58:36.827Z] envPath: C:\Users\pavan\Downloads\Video-Portfolio-main\Video-Portfolio-main\.env.local, exists: true
+  Parsed MONGODB_URI: mongodb+srv://ManepalliPavanVedesh:****@cluster0.tu1wd6o.mongodb.net/portfolio?retryWrites=true&w=majority
+  Final URI used: mongodb+srv://ManepalliPavanVedesh:****@cluster0.tu1wd6o.mongodb.net/portfolio?retryWrites=true&w=majority
+[2026-06-26T05:58:45.450Z] envPath: C:\Users\pavan\Downloads\Video-Portfolio-main\Video-Portfolio-main\.env.local, exists: true
+  Parsed MONGODB_URI: mongodb+srv://ManepalliPavanVedesh:****@cluster0.tu1wd6o.mongodb.net/portfolio?retryWrites=true&w=majority
+  Final URI used: mongodb+srv://ManepalliPavanVedesh:****@cluster0.tu1wd6o.mongodb.net/portfolio?retryWrites=true&w=majority
+[2026-06-26T06:17:34.746Z] envPath: C:\Users\pavan\Downloads\Video-Portfolio-main\Video-Portfolio-main\.env.local, exists: true
+  Parsed MONGODB_URI: mongodb+srv://lakshmikranthi6284_db_user:****@video-protfolio.ka2kkb4.mongodb.net/portfolio?appName=video-protfolio
+  Final URI used: mongodb+srv://lakshmikranthi6284_db_user:****@video-protfolio.ka2kkb4.mongodb.net/portfolio?appName=video-protfolio
+[2026-06-26T06:17:34.758Z] envPath: C:\Users\pavan\Downloads\Video-Portfolio-main\Video-Portfolio-main\.env.local, exists: true
+  Parsed MONGODB_URI: mongodb+srv://lakshmikranthi6284_db_user:****@video-protfolio.ka2kkb4.mongodb.net/portfolio?appName=video-protfolio
+  Final URI used: mongodb+srv://lakshmikranthi6284_db_user:****@video-protfolio.ka2kkb4.mongodb.net/portfolio?appName=video-protfolio
+[2026-06-26T06:18:01.561Z] envPath: C:\Users\pavan\Downloads\Video-Portfolio-main\Video-Portfolio-main\.env.local, exists: true
+  Parsed MONGODB_URI: mongodb+srv://lakshmikranthi6284_db_user:****@video-protfolio.ka2kkb4.mongodb.net/portfolio?appName=video-protfolio
+  Final URI used: mongodb+srv://lakshmikranthi6284_db_user:****@video-protfolio.ka2kkb4.mongodb.net/portfolio?appName=video-protfolio
+[2026-06-26T06:18:01.575Z] envPath: C:\Users\pavan\Downloads\Video-Portfolio-main\Video-Portfolio-main\.env.local, exists: true
+  Parsed MONGODB_URI: mongodb+srv://lakshmikranthi6284_db_user:****@video-protfolio.ka2kkb4.mongodb.net/portfolio?appName=video-protfolio
+  Final URI used: mongodb+srv://lakshmikranthi6284_db_user:****@video-protfolio.ka2kkb4.mongodb.net/portfolio?appName=video-protfolio
+[2026-06-26T06:18:42.116Z] envPath: C:\Users\pavan\Downloads\Video-Portfolio-main\Video-Portfolio-main\.env.local, exists: true
+  Parsed MONGODB_URI: mongodb+srv://lakshmikranthi6284_db_user:****@video-protfolio.ka2kkb4.mongodb.net/portfolio?appName=video-protfolio
+  Final URI used: mongodb+srv://lakshmikranthi6284_db_user:****@video-protfolio.ka2kkb4.mongodb.net/portfolio?appName=video-protfolio
+[2026-06-26T06:18:42.270Z] envPath: C:\Users\pavan\Downloads\Video-Portfolio-main\Video-Portfolio-main\.env.local, exists: true
+  Parsed MONGODB_URI: mongodb+srv://lakshmikranthi6284_db_user:****@video-protfolio.ka2kkb4.mongodb.net/portfolio?appName=video-protfolio
+  Final URI used: mongodb+srv://lakshmikranthi6284_db_user:****@video-protfolio.ka2kkb4.mongodb.net/portfolio?appName=video-protfolio
+[2026-06-26T06:19:07.605Z] envPath: C:\Users\pavan\Downloads\Video-Portfolio-main\Video-Portfolio-main\.env.local, exists: true
+  Parsed MONGODB_URI: mongodb+srv://lakshmikranthi6284_db_user:****@video-protfolio.ka2kkb4.mongodb.net/portfolio?appName=video-protfolio
+  Final URI used: mongodb+srv://lakshmikranthi6284_db_user:****@video-protfolio.ka2kkb4.mongodb.net/portfolio?appName=video-protfolio
+[2026-06-26T06:19:07.621Z] envPath: C:\Users\pavan\Downloads\Video-Portfolio-main\Video-Portfolio-main\.env.local, exists: true
+  Parsed MONGODB_URI: mongodb+srv://lakshmikranthi6284_db_user:****@video-protfolio.ka2kkb4.mongodb.net/portfolio?appName=video-protfolio
+  Final URI used: mongodb+srv://lakshmikranthi6284_db_user:****@video-protfolio.ka2kkb4.mongodb.net/portfolio?appName=video-protfolio
+[2026-06-26T06:19:07.860Z] envPath: C:\Users\pavan\Downloads\Video-Portfolio-main\Video-Portfolio-main\.env.local, exists: true
+  Parsed MONGODB_URI: mongodb+srv://lakshmikranthi6284_db_user:****@video-protfolio.ka2kkb4.mongodb.net/portfolio?appName=video-protfolio
+  Final URI used: mongodb+srv://lakshmikranthi6284_db_user:****@video-protfolio.ka2kkb4.mongodb.net/portfolio?appName=video-protfolio
+[2026-06-26T06:19:08.049Z] envPath: C:\Users\pavan\Downloads\Video-Portfolio-main\Video-Portfolio-main\.env.local, exists: true
+  Parsed MONGODB_URI: mongodb+srv://lakshmikranthi6284_db_user:****@video-protfolio.ka2kkb4.mongodb.net/portfolio?appName=video-protfolio
+  Final URI used: mongodb+srv://lakshmikranthi6284_db_user:****@video-protfolio.ka2kkb4.mongodb.net/portfolio?appName=video-protfolio
+[2026-06-26T06:24:50.141Z] envPath: C:\Users\pavan\Downloads\Video-Portfolio-main\Video-Portfolio-main\.env.local, exists: true
+  Parsed MONGODB_URI: mongodb+srv://lakshmikranthi6284_db_user:****@video-protfolio.ka2kkb4.mongodb.net/portfolio?appName=video-protfolio
+  Final URI used: mongodb+srv://lakshmikranthi6284_db_user:****@video-protfolio.ka2kkb4.mongodb.net/portfolio?appName=video-protfolio
+[2026-06-26T06:24:50.158Z] envPath: C:\Users\pavan\Downloads\Video-Portfolio-main\Video-Portfolio-main\.env.local, exists: true
+  Parsed MONGODB_URI: mongodb+srv://lakshmikranthi6284_db_user:****@video-protfolio.ka2kkb4.mongodb.net/portfolio?appName=video-protfolio
+  Final URI used: mongodb+srv://lakshmikranthi6284_db_user:****@video-protfolio.ka2kkb4.mongodb.net/portfolio?appName=video-protfolio
+[2026-06-26T06:24:50.355Z] envPath: C:\Users\pavan\Downloads\Video-Portfolio-main\Video-Portfolio-main\.env.local, exists: true
+  Parsed MONGODB_URI: mongodb+srv://lakshmikranthi6284_db_user:****@video-protfolio.ka2kkb4.mongodb.net/portfolio?appName=video-protfolio
+  Final URI used: mongodb+srv://lakshmikranthi6284_db_user:****@video-protfolio.ka2kkb4.mongodb.net/portfolio?appName=video-protfolio
+[2026-06-26T06:24:50.543Z] envPath: C:\Users\pavan\Downloads\Video-Portfolio-main\Video-Portfolio-main\.env.local, exists: true
+  Parsed MONGODB_URI: mongodb+srv://lakshmikranthi6284_db_user:****@video-protfolio.ka2kkb4.mongodb.net/portfolio?appName=video-protfolio
+  Final URI used: mongodb+srv://lakshmikranthi6284_db_user:****@video-protfolio.ka2kkb4.mongodb.net/portfolio?appName=video-protfolio
