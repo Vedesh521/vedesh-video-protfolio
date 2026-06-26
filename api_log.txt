@@ -273,3 +273,27 @@
 [2026-06-26T06:24:50.543Z] envPath: C:\Users\pavan\Downloads\Video-Portfolio-main\Video-Portfolio-main\.env.local, exists: true
   Parsed MONGODB_URI: mongodb+srv://lakshmikranthi6284_db_user:****@video-protfolio.ka2kkb4.mongodb.net/portfolio?appName=video-protfolio
   Final URI used: mongodb+srv://lakshmikranthi6284_db_user:****@video-protfolio.ka2kkb4.mongodb.net/portfolio?appName=video-protfolio
+[2026-06-26T06:43:51.258Z] envPath: C:\Users\pavan\Downloads\Video-Portfolio-main\Video-Portfolio-main\.env.local, exists: true
+  Parsed MONGODB_URI: mongodb+srv://lakshmikranthi6284_db_user:****@video-protfolio.ka2kkb4.mongodb.net/portfolio?appName=video-protfolio
+  Final URI used: mongodb+srv://lakshmikranthi6284_db_user:****@video-protfolio.ka2kkb4.mongodb.net/portfolio?appName=video-protfolio
+[2026-06-26T06:43:51.282Z] envPath: C:\Users\pavan\Downloads\Video-Portfolio-main\Video-Portfolio-main\.env.local, exists: true
+  Parsed MONGODB_URI: mongodb+srv://lakshmikranthi6284_db_user:****@video-protfolio.ka2kkb4.mongodb.net/portfolio?appName=video-protfolio
+  Final URI used: mongodb+srv://lakshmikranthi6284_db_user:****@video-protfolio.ka2kkb4.mongodb.net/portfolio?appName=video-protfolio
+[2026-06-26T06:43:51.844Z] envPath: C:\Users\pavan\Downloads\Video-Portfolio-main\Video-Portfolio-main\.env.local, exists: true
+  Parsed MONGODB_URI: mongodb+srv://lakshmikranthi6284_db_user:****@video-protfolio.ka2kkb4.mongodb.net/portfolio?appName=video-protfolio
+  Final URI used: mongodb+srv://lakshmikranthi6284_db_user:****@video-protfolio.ka2kkb4.mongodb.net/portfolio?appName=video-protfolio
+[2026-06-26T06:43:52.088Z] envPath: C:\Users\pavan\Downloads\Video-Portfolio-main\Video-Portfolio-main\.env.local, exists: true
+  Parsed MONGODB_URI: mongodb+srv://lakshmikranthi6284_db_user:****@video-protfolio.ka2kkb4.mongodb.net/portfolio?appName=video-protfolio
+  Final URI used: mongodb+srv://lakshmikranthi6284_db_user:****@video-protfolio.ka2kkb4.mongodb.net/portfolio?appName=video-protfolio
+[2026-06-26T06:57:52.651Z] envPath: C:\Users\pavan\Downloads\Video-Portfolio-main\Video-Portfolio-main\.env.local, exists: true
+  Parsed MONGODB_URI: mongodb+srv://lakshmikranthi6284_db_user:****@video-protfolio.ka2kkb4.mongodb.net/portfolio?appName=video-protfolio
+  Final URI used: mongodb+srv://lakshmikranthi6284_db_user:****@video-protfolio.ka2kkb4.mongodb.net/portfolio?appName=video-protfolio
+[2026-06-26T06:57:52.664Z] envPath: C:\Users\pavan\Downloads\Video-Portfolio-main\Video-Portfolio-main\.env.local, exists: true
+  Parsed MONGODB_URI: mongodb+srv://lakshmikranthi6284_db_user:****@video-protfolio.ka2kkb4.mongodb.net/portfolio?appName=video-protfolio
+  Final URI used: mongodb+srv://lakshmikranthi6284_db_user:****@video-protfolio.ka2kkb4.mongodb.net/portfolio?appName=video-protfolio
+[2026-06-26T06:57:52.847Z] envPath: C:\Users\pavan\Downloads\Video-Portfolio-main\Video-Portfolio-main\.env.local, exists: true
+  Parsed MONGODB_URI: mongodb+srv://lakshmikranthi6284_db_user:****@video-protfolio.ka2kkb4.mongodb.net/portfolio?appName=video-protfolio
+  Final URI used: mongodb+srv://lakshmikranthi6284_db_user:****@video-protfolio.ka2kkb4.mongodb.net/portfolio?appName=video-protfolio
+[2026-06-26T06:57:53.224Z] envPath: C:\Users\pavan\Downloads\Video-Portfolio-main\Video-Portfolio-main\.env.local, exists: true
+  Parsed MONGODB_URI: mongodb+srv://lakshmikranthi6284_db_user:****@video-protfolio.ka2kkb4.mongodb.net/portfolio?appName=video-protfolio
+  Final URI used: mongodb+srv://lakshmikranthi6284_db_user:****@video-protfolio.ka2kkb4.mongodb.net/portfolio?appName=video-protfolio

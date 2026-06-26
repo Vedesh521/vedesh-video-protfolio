@@ -3,10 +3,12 @@ import { motion, AnimatePresence } from 'framer-motion';
 import { FiPlay, FiPause, FiArrowRight } from 'react-icons/fi';
 
 const roles = [
+  'Founder @ UXITech',
+  'Full-Stack Developer',
   'AI Engineer',
-  'Full Stack Developer',
-  'Computer Vision Developer',
-  'Generative AI Builder'
+  'Content Creator',
+  'Digital Strategist',
+  'UI/UX Designer'
 ];
 
 const Hero = () => {
@@ -105,7 +107,7 @@ const Hero = () => {
             animate={{ opacity: 1 }}
             transition={{ delay: 3.1, duration: 1 }}
           >
-            I build AI-powered applications, computer vision systems, intelligent chatbots, and modern web experiences using React, Node.js, Python, DeepFace, OpenCV, and Generative AI technologies.
+            I build AI-powered applications, scalable web platforms, and business automation systems that help startups and businesses grow digitally. Beyond development, I'm also a content creator, helping brands increase their online presence through strategic content, promotional campaigns, and digital storytelling.
           </motion.p>
 
           <motion.div 

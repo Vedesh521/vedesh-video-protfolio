@@ -117,7 +117,9 @@ const About = () => {
             viewport={{ once: true }}
             transition={{ duration: 0.8, delay: 0.2 }}
           >
-            I am a Computer Science student passionate about <span className="font-bold text-black bg-white px-2 py-0.5 rounded-md">Artificial Intelligence</span>, Computer Vision, Full Stack Development, and Generative AI. I enjoy building intelligent systems that solve real-world problems and creating visually stunning digital experiences.
+            Technology has always been more than code to me — it&apos;s a way to solve real problems. I&apos;m currently pursuing <span className="font-bold text-black bg-white px-2 py-0.5 rounded-md">B.Tech in AI &amp; ML</span>, while leading <span className="font-bold text-black bg-white px-2 py-0.5 rounded-md">UXITech</span>, where I work with startups and businesses to build websites, AI solutions, business automation systems, restaurant platforms, school management software, and digital branding strategies.
+            <br /><br />
+            Alongside software development, I&apos;m a content creator who enjoys sharing technology, entrepreneurship, and digital growth with thousands of people through engaging content. My goal is simple: create technology that helps people and businesses grow.
           </motion.p>
 
           {/* Tech Stack Logos */}
